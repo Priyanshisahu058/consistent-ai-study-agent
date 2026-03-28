@@ -1,2 +1,9 @@
-# consistent-ai-study-agent
-An AI-powered adaptive study companion built with FastAPI, React, and Groq. It generates personalized learning roadmaps and dynamically adjusts schedules based on student performance and consistency trends to prevent burnout and drop-outs
+# Nudge AI: The Adaptive Study Copilot 🎓
+
+> Solving the consistency gap in student learning through real-time AI adjustment.
+
+## 🛠️ Tech Stack
+- **Frontend:** React + Vite + Tailwind CSS
+- **Backend:** FastAPI (Python)
+- **LLM:** Llama 3 via Groq (Inference speed < 500ms)
+- **Database:** MongoDB Atlas
